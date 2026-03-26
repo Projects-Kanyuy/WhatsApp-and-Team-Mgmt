@@ -5,8 +5,6 @@ backend/node_modules/
 .pnp.js
 
 # Environment Secrets (CRITICAL)
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,7 +24,6 @@ logs/
 *.log
 
 # IDE and OS files
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -35,3 +32,7 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
